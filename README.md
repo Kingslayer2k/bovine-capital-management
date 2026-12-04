@@ -100,7 +100,3 @@ U.S. Securities and Exchange Commission. (2026). *EDGAR XBRL company facts* [Dat
 Vanguard. (2025). *Vanguard economic and market outlook for 2026: AI exuberance: Economic upside, stock market downside*. https://corporate.vanguard.com/content/dam/corp/research/pdf/isg_vemo_2026.pdf
 
 Yahoo Finance. (2026). *Historical prices* [Data set]. https://finance.yahoo.com
-
-## How to cite
-
-Bovine Capital Management. (2026). *Bovine Capital Management WInS 2026 analysis* [Computer software]. GitHub. https://github.com/YOUR-USERNAME/bovine-capital-wins-2026
