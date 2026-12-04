@@ -101,10 +101,6 @@ Vanguard. (2025). *Vanguard economic and market outlook for 2026: AI exuberance:
 
 Yahoo Finance. (2026). *Historical prices* [Data set]. https://finance.yahoo.com
 
-## AI use
-
-The team used Claude (Anthropic) to help write, debug and document the code in this repository. The team chose the methods, the screening criteria and the weights, and checked every result against the report.
-
 ## How to cite
 
 Bovine Capital Management. (2026). *Bovine Capital Management WInS 2026 analysis* [Computer software]. GitHub. https://github.com/YOUR-USERNAME/bovine-capital-wins-2026
