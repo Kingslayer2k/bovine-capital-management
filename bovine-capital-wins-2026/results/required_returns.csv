@@ -1,0 +1,5 @@
+goal,target_2033,required_return_pct
+Reserve only,452000,0.08
+Reserve + $50k facility,502000,1.95
+Reserve + ~$155k facility (median outcome),607000,5.42
+Reserve + $200k facility,652000,6.75
