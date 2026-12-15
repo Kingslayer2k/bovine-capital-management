@@ -4,9 +4,9 @@ Code and results behind Bovine Capital Management's final report for the 2026 Wh
 
 Every number below can be regenerated from public data with the scripts in `src/`.
 
-## What the report claims, and where each number comes from
+## Report Claims and Origin 
 
-| Claim in the report | Value | Script |
+| Report Claim | Value | Script |
 |---|---|---|
 | Operating reserve needed in 2033 (3.5% Treasury ladder, 5% cushion) | $452,000 | `funding.py` |
 | Annual return needed for the reserve plus a ~$155k facility | 5.4% | `funding.py` |
@@ -35,7 +35,7 @@ Every number below can be regenerated from public data with the scripts in `src/
 
 Small differences from the report (a few tenths of a point, or about $1,000) come from random sampling in the Monte Carlo simulation; see *Limitations*.
 
-## Repository layout
+## Repo layout
 
 ```
 data/universe.csv            537 companies screened across six sectors (ticker, industry, sector)
@@ -49,7 +49,7 @@ src/diversification.py       covariance matrix, correlations and risk shares of 
 results/                     CSV output of every script
 ```
 
-## How to run it
+## How to run
 
 ```bash
 pip install -r requirements.txt
@@ -67,7 +67,7 @@ python src/weight_sensitivity.py
 
 ## Methods
 
-**Screener (Birth phase).** Each raw metric is converted to a 0–10 percentile score, `10 × (rank − 1) / (n − 1)`, so metrics in different units can be combined and a single outlier cannot dominate. Price metrics are ranked against the whole sample; accounting metrics are ranked within each company's industry (or its sector if the industry has fewer than 10 companies with data).
+**Screener (Birth phase).** Each raw metric is converted to a 0–10 percentile score, `10 × (rank − 1) / (n − 1)` to combine metrics with different units and prevent skewed, contextless data. Price metrics are ranked against the whole sample; accounting metrics are ranked within each company's industry (or its sector if the industry has fewer than 10 companies with data).
 
 - *Growth:* 3-year revenue CAGR (40%), recent revenue growth (30%), 3-year change in operating margin (30%). Financials use median 3-year return on equity in place of margin change.
 - *Stability:* volatility, the average of 1- and 5-year annualized volatility (20%); expected shortfall, the average of the worst 5% of daily returns over 5 years (15%); 5-year maximum drawdown (25%); operating-margin variability (20%); worst 5-year free-cash-flow margin (20%). Financials use capital strength and return-on-equity measures, REITs use operating cash flow instead of free cash flow, and clean energy uses the worst operating margin instead of margin variability.
